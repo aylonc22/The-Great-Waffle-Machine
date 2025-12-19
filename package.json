@@ -1,0 +1,11 @@
+{
+    "name": "waffleworks",
+    "version": "1.0.0",
+    "description": "Lumon Innie Task Scheduler",
+    "main": "src/index.js",
+    "scripts": {
+        "start": "node src/index.js examples/1.json"
+    },
+    "type": "module",
+    "dependencies": {}
+}
